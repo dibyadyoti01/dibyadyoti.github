@@ -8,19 +8,45 @@
 .blog-world:after{content:"";position:absolute;z-index:-1;inset:0;opacity:.2;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%23d8a7a0' stroke-width='1.15'%3E%3Ccircle cx='210' cy='210' r='35'/%3E%3Ccircle cx='210' cy='210' r='57'/%3E%3Cpath d='M210 105 C235 145 275 170 315 210 C275 250 235 275 210 315 C185 275 145 250 105 210 C145 170 185 145 210 105Z'/%3E%3Cpath d='M210 70 C225 125 295 140 350 210 C295 280 225 295 210 350 C195 295 125 280 70 210 C125 140 195 125 210 70Z'/%3E%3Cpath d='M210 30 Q240 90 300 90 Q300 150 390 210 Q300 270 300 330 Q240 330 210 390 Q180 330 120 330 Q120 270 30 210 Q120 150 120 90 Q180 90 210 30Z'/%3E%3C/g%3E%3C/svg%3E");background-size:420px;background-position:right 8% top 30px;background-repeat:no-repeat}
 .blog-hero{position:relative;padding:90px 0 45px;min-height:500px}.blog-kicker{display:flex;align-items:center;gap:12px;color:var(--cyan);font:700 10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}.blog-kicker:before{content:"";width:35px;height:1px;background:var(--pink)}
 .blog-hero h1{font:600 clamp(68px,11vw,128px)/.98 'Playfair Display',Georgia,serif;letter-spacing:-.065em;margin:35px 0 22px;max-width:850px}.blog-hero h1 em{color:var(--pink)}
-.greeting{position:absolute;right:4%;top:65px;display:flex;flex-direction:column;align-items:flex-end;transform:rotate(7deg)}.greeting .bn{font:600 clamp(35px,5vw,64px)/1.2 'Noto Serif Bengali',serif;color:#f0b4a8;text-shadow:0 0 35px rgba(255,79,163,.15)}.greeting .hi{font:500 23px 'Noto Serif Devanagari',serif;color:var(--cyan);margin-top:4px}.greeting .roman{font:700 8px Arial,sans-serif;letter-spacing:.22em;color:var(--muted);margin-top:7px}
+.hello-line{font:500 clamp(23px,3.4vw,38px)/1.3 'Playfair Display',Georgia,serif;color:var(--muted);margin:46px 0 -16px}.hello-line em{color:var(--pink);font-style:italic}.spidey{position:absolute;right:7%;top:0;width:190px;z-index:2;transform:rotate(3deg);filter:drop-shadow(0 12px 16px rgba(0,0,0,.18));pointer-events:none}.spidey svg{width:100%;height:auto;overflow:visible}
 .hero-deck{max-width:620px;color:var(--muted);font-size:19px;line-height:1.75;margin:25px 0 0}
 .marginalia{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0 30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font:700 9px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}.marginalia .scripts{font:500 18px 'Noto Serif Bengali',serif;letter-spacing:0;text-transform:none;color:#e5b3a8}
 .blog-body{padding:55px 0 95px}.vibe-line{font-size:clamp(25px,4vw,42px);line-height:1.35;letter-spacing:-.025em;max-width:900px;margin:0 0 52px;font-family:'Playfair Display',Georgia,serif}.vibe-line span{color:var(--pink);font-style:italic}.vibe-line small{display:block;margin-top:13px;font:700 9px Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--cyan)}
 .archive-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:15px}.archive-head h2{font:500 30px 'Playfair Display',Georgia,serif}.archive-head span{font:700 9px Arial,sans-serif;letter-spacing:.16em;color:var(--muted)}
 .post-row{display:grid;grid-template-columns:70px minmax(0,1fr);gap:20px;padding:30px 5px;border-bottom:1px solid var(--line);transition:padding .2s,background .2s}.post-row:hover{padding-left:14px;background:linear-gradient(90deg,rgba(255,79,163,.055),transparent 75%)}.post-no{font:italic 30px 'Playfair Display',serif;color:var(--pink);opacity:.75}.post-meta{font:700 9px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}.post-row h3{font:500 clamp(25px,4vw,39px)/1.15 'Playfair Display',Georgia,serif;letter-spacing:-.025em;margin:10px 0}.post-row p{max-width:760px;color:var(--muted);margin:0 0 12px;font-size:15px}.post-read{font:700 9px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--pink)}
 .endnote{display:flex;justify-content:space-between;align-items:end;gap:20px;padding-top:42px;color:var(--muted)}.endnote .bengali-note{font:500 23px 'Noto Serif Bengali',serif;color:#e5b3a8}.endnote .hindi-note{font:500 19px 'Noto Serif Devanagari',serif;color:var(--cyan);text-align:right}
-@media(max-width:650px){.blog-hero{padding:70px 0 35px;min-height:440px}.greeting{top:30px;right:2%;opacity:.8}.greeting .bn{font-size:35px}.greeting .hi{font-size:17px}.blog-hero h1{font-size:clamp(58px,15vw,84px);margin-top:105px}.hero-deck{font-size:17px}.marginalia{align-items:flex-start;flex-direction:column;gap:12px}.blog-body{padding-top:40px}.post-row{grid-template-columns:40px 1fr;gap:12px;padding:24px 0}.post-no{font-size:23px}.archive-head h2{font-size:25px}.endnote{align-items:flex-start;flex-direction:column}.endnote .hindi-note{text-align:left}}
+@media(max-width:650px){.blog-hero{padding:70px 0 35px;min-height:440px}.spidey{width:125px;right:1%;top:0}.hello-line{margin-top:130px;font-size:25px}.blog-hero h1{font-size:clamp(58px,15vw,84px);margin-top:28px}.hero-deck{font-size:17px}.marginalia{align-items:flex-start;flex-direction:column;gap:12px}.blog-body{padding-top:40px}.post-row{grid-template-columns:40px 1fr;gap:12px;padding:24px 0}.post-no{font-size:23px}.archive-head h2{font-size:25px}.endnote{align-items:flex-start;flex-direction:column}.endnote .hindi-note{text-align:left}}
 </style></head>
 <body><header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html">DIBYADYOTI<span>01</span></a><nav aria-label="Primary"><a href="index.html">Home</a><a href="writing.html" aria-current="page">Blogs</a><a href="wishlist.html">Wishlist</a><a href="reading.html">Reading</a><a href="about.html">About</a><a href="contact.html">Stay in touch</a></nav><button class="theme-toggle" aria-label="Toggle theme">◐</button></div></header>
 <main class="blog-world">
 <section class="container blog-hero"><div class="blog-kicker">A notebook on the internet · Est. somewhere between ideas &amp; insomnia</div>
-<div class="greeting"><span class="bn" lang="bn">নমস্কার</span><span class="hi" lang="hi">नमस्ते</span><span class="roman">NOMOSHKAR / NAMASTE</span></div>
+<div class="hello-line">Hello, <em>Dibyadyoti</em> this side.</div>
+<div class="spidey" aria-label="Spider-Man hanging upside down, waving and saying hi">
+  <svg viewBox="0 0 240 300" role="img" aria-labelledby="spidey-title">
+    <title id="spidey-title">Spider-Man hanging from a web, waving hello</title>
+    <path d="M115 0 V48" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 4" opacity=".65"/>
+    <path d="M115 47 C115 61 106 68 96 76" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <g stroke="#171b35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M91 78 C69 76 54 87 48 108 L29 143 Q25 151 33 155 Q40 159 46 151 L73 126 L80 166 L59 203 Q54 214 64 218 Q73 222 80 212 L111 177 L133 210 Q140 219 148 213 Q156 207 149 197 L132 157 L144 119 Q151 99 132 86Z" fill="#e52d3b"/>
+      <path d="M92 82 Q74 91 70 112 L84 126 L104 111 L120 127 L139 112 Q138 92 120 84Z" fill="#1764b5"/>
+      <path d="M49 106 L28 140 Q23 148 31 153 Q38 158 44 150 L69 124" fill="#e52d3b"/>
+      <path d="M28 140 L19 131 L14 141 L27 155" fill="#1764b5"/>
+      <path d="M133 99 Q153 79 164 62 Q171 53 178 60 Q184 67 176 75 L149 116" fill="#e52d3b"/>
+      <path d="M178 60 Q190 48 194 56 Q198 63 187 72 L176 80" fill="#1764b5"/>
+      <path d="M82 164 L62 200 Q55 210 64 215 Q73 220 80 210 L111 176" fill="#1764b5"/>
+      <path d="M111 176 L133 209 Q140 218 148 212 Q155 206 148 197 L132 157" fill="#e52d3b"/>
+      <path d="M85 97 Q99 88 116 96 L124 111 Q105 123 83 110Z" fill="#f4f1e9"/>
+      <path d="M88 99 Q98 94 105 98 L101 109 Q93 110 88 105Z" fill="#fff"/>
+      <path d="M112 98 Q121 94 124 102 L119 110 Q112 111 108 107Z" fill="#fff"/>
+    </g>
+    <g fill="none" stroke="#171b35" stroke-width="1.2" opacity=".8">
+      <path d="M94 81 L104 111 L116 83 M83 110 L124 110 M104 111 L111 177 M82 126 L132 157"/>
+      <path d="M83 91 L104 111 L130 91 M73 105 L104 111 L140 105 M72 120 L104 111 L137 121"/>
+    </g>
+    <path d="M167 37 Q174 18 202 22 Q230 26 224 49 Q219 68 192 63 L180 72 L182 59 Q160 54 167 37Z" fill="#fff7ed" stroke="#e52d3b" stroke-width="2"/>
+    <text x="195" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="800" fill="#20243a">hi!</text>
+  </svg>
+</div>
 <h1>Come in.<br><em>Stay curious.</em></h1>
 <p class="hero-deck">This is my little corner for things I read, questions I keep asking, and thoughts that refuse to leave quietly. No grand conclusions. Just a curious mind, a few open tabs, and an unreasonable amount of coffee.</p></section>
 <div class="container marginalia"><span>কলকাতা থেকে একটু দূরে, নিজের মতো</span><span class="scripts" lang="bn">আড্ডা · ভাবনা · কৌতূহল</span><span lang="hi">थोड़ी बातें, थोड़े ख़याल</span></div>
