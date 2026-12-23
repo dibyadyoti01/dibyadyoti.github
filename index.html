@@ -2,71 +2,39 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Dibyadyoti Sarkar — a personal space for physics, ideas, writing and curiosity.">
-<meta name="theme-color" content="#f4f0e8">
-<title>Dibyadyoti — Ideas in orbit</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Dibyadyoti Sarkar — physics, ideas, writing and unfinished thoughts.">
+<title>Dibyadyoti — Hello, I'm Dibyadyoti</title><link rel="stylesheet" href="style.css">
 </head>
 <body class="home-page">
-<div class="home-grain" aria-hidden="true"></div>
+<canvas id="physics-field" aria-hidden="true"></canvas>
 <header class="site-header"><div class="container nav-wrap">
 <a class="brand" href="index.html">DIBYADYOTI<span>01</span></a>
 <nav aria-label="Primary"><a href="index.html" aria-current="page">Home</a><a href="writing.html">Blogs</a></nav>
-<a class="nav-contact" href="writing.html">ENTER THE NOTEBOOK <span>↗</span></a>
+<button class="theme-toggle" aria-label="Toggle theme">◐</button>
 </div></header>
-<main class="new-home">
-<section class="new-hero container">
-<div class="hero-topline"><span><i></i> PERSONAL WEBSITE / EST. 2026</span><span>AGARTALA, INDIA · 23°50'N</span></div>
-<div class="new-hero-grid">
-<div class="new-hero-copy">
-<p class="hero-overline">PHYSICS GRADUATE · CURIOUS HUMAN</p>
-<h1>Hello,<br><em>Dibyadyoti.</em></h1>
-<p class="new-intro">A mind wandering between the laws of the universe and the rules we make up down here.</p>
-<div class="new-hero-actions"><a class="pill-button" href="writing.html">Explore my writing <span>↗</span></a><a class="quiet-link" href="#about">A little about me ↓</a></div>
-</div>
-<div class="hero-art" aria-label="Abstract illustration of an orbiting planet">
-<div class="art-stamp">IDEAS<br>IN<br>ORBIT</div>
-<div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div><div class="art-orbit orbit-c"></div>
-<div class="art-planet"><span>D.</span></div><div class="art-moon"></div>
-<div class="art-caption"><span>FIG. 01</span><span>THE CURIOUS MIND</span></div>
-</div>
-</div>
-<div class="hero-bottomline"><span>SCROLL A LITTLE. STAY A WHILE.</span><span>↓</span><span>01 — 04</span></div>
+<main>
+<section class="home-hero container">
+<div class="hero-kicker"><span></span> WELCOME</div>
+<div class="hero-grid"><div>
+<h1>Hello! I'm<br><em>Dibyadyoti.</em></h1>
+<p class="hero-copy">I write, read, think, and occasionally change my mind. This is my little corner of the internet for ideas, observations, questions, unfinished thoughts and things worth remembering.</p>
+<div class="hero-actions"><a class="button" href="writing.html">Read my writing ↗</a><a class="text-link" href="#about">About me</a></div>
+</div><div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">D</div></div></div>
+<div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
 </section>
-
-<section class="ticker" aria-label="Interests"><div class="ticker-track"><span>PHYSICS</span><b>✳</b><span>ECONOMICS</span><b>✳</b><span>TECHNOLOGY</span><b>✳</b><span>PHILOSOPHY</span><b>✳</b><span>POLITICS</span><b>✳</b><span>CONSCIOUSNESS</span><b>✳</b><span>PHYSICS</span><b>✳</b><span>ECONOMICS</span><b>✳</b><span>TECHNOLOGY</span><b>✳</b><span>PHILOSOPHY</span><b>✳</b><span>POLITICS</span><b>✳</b><span>CONSCIOUSNESS</span><b>✳</b></div></section>
-
-<section class="container about-bento" id="about">
-<div class="bento-heading"><p class="section-tag">01 / THE PERSON BEHIND THE TABS</p><span>ABOUT THIS HUMAN</span></div>
-<div class="bento-grid">
-<article class="bento-card about-main"><span class="card-index">A LITTLE CONTEXT</span><h2>Curious by nature.<br><em>Interdisciplinary by choice.</em></h2><p>I'm a Physics graduate interested in how the world works — from the behaviour of matter to the behaviour of markets, institutions and people. I enjoy connecting ideas across disciplines, questioning assumptions and following evidence wherever it leads.</p><p>Based in Agartala, Tripura. Usually thinking about something, reading something, or making another cup of black coffee.</p><span class="handwritten">still figuring it out ↗</span></article>
-<article class="bento-card bento-physics"><span class="card-index">01 — SCIENCE</span><div class="mini-atom"><i></i><i></i><i></i><b></b></div><h3>The universe<br>is strange.</h3><p>Physics, computation, AI and emerging technologies.</p></article>
-<article class="bento-card bento-society"><span class="card-index">02 — SOCIETY</span><div class="society-symbol">≋</div><h3>People are<br>interesting.</h3><p>Economics, politics, philosophy and social questions.</p></article>
-<article class="bento-card bento-writing"><span class="card-index">03 — NOTES</span><div class="writing-symbol">“</div><h3>Thinking<br>out loud.</h3><p>Essays, observations, unfinished arguments and occasional detours.</p><a href="writing.html">VISIT THE BLOG ↗</a></article>
-</div>
+<section class="section container home-about" id="about">
+<p class="eyebrow">A little about me</p>
+<h2>Curious by nature.<br><em>Interdisciplinary by choice.</em></h2>
+<p class="hero-copy">I am a Physics graduate interested in the intersection of physics, computational science, artificial intelligence and emerging technologies. I enjoy exploring how mathematical and physical principles explain the world, and how computational methods can help us investigate complex systems.</p>
+<p class="hero-copy">My interests extend beyond science. I find myself drawn to economics, politics, philosophy, spirituality and social questions — especially where technology, institutions and human behaviour meet. I like connecting ideas across disciplines, questioning assumptions and following an argument wherever the evidence leads.</p>
+<p class="hero-copy">I come from Agartala, Tripura, in India's northeast. This website is a space to collect what I am learning, what I am thinking about, and what I may change my mind about later. Usually, there is a cup of black coffee somewhere nearby.</p>
+<div class="hero-actions"><a class="text-link" href="writing.html">Explore the blog ↗</a></div>
 </section>
-
-<section class="reading-section">
-<div class="container">
-<div class="section-heading-row"><div><p class="section-tag">02 / FROM THE NOTEBOOK</p><h2>Ideas worth<br><em>spending time with.</em></h2></div><a class="all-writing" href="writing.html">ALL WRITING <span>↗</span></a></div>
-<div class="writing-cards">
-<a class="writing-card card-status" href="architecture-of-status.html"><div class="writing-card-top"><span>ESSAY  /  02</span><span>ECONOMICS · SOCIETY</span></div><div class="card-illustration status-illustration"><div class="stacked-shapes"><i></i><i></i><i></i><i></i></div><span>WHO GETS<br>TO MATTER?</span></div><h3>The Architecture<br>of Status</h3><p>Capitalism, democracy, white-collar prestige and the fragility of the middle class.</p><div class="card-read">READ THE ESSAY <b>↗</b></div></a>
-<a class="writing-card card-ai" href="beyond-capitalism.html"><div class="writing-card-top"><span>ESSAY  /  01</span><span>TECHNOLOGY · ECONOMICS</span></div><div class="card-illustration ai-illustration"><div class="ai-sun"></div><div class="ai-grid"></div><span>AFTER<br>SCARCITY?</span></div><h3>Beyond Capitalism</h3><p>Is artificial intelligence taking us towards an economy we have never known?</p><div class="card-read">READ THE ESSAY <b>↗</b></div></a>
-</div>
-</div>
+<section class="home-feature container">
+<div class="feature-label"><p class="eyebrow">Recently published</p><span>01 / ESSAY</span></div>
+<a class="featured-post" href="beyond-capitalism.html"><div><small>TECHNOLOGY · ECONOMICS · SOCIETY</small><h2>Beyond<br><em>Capitalism.</em></h2><p>Is AI taking us towards an economy we have never known?</p></div><span class="featured-arrow">↗</span></a>
 </section>
-
-<section class="container curiosity-section">
-<div class="curiosity-left"><p class="section-tag">03 / CURRENTLY EXPLORING</p><h2>Many tabs.<br><em>One brain.</em></h2></div>
-<div class="curiosity-right"><p>Some recurring rabbit holes. The list changes; the curiosity doesn't.</p><div class="interest-cloud"><span>Quantum ideas</span><span>Artificial intelligence</span><span>Political economy</span><span>Consciousness</span><span>Indian society</span><span>Human behaviour</span><span>Spiritual traditions</span><span>Technology & power</span></div></div>
-</section>
-
-<section class="closing-note">
-<div class="container closing-inner"><p class="section-tag">04 / A SMALL REMINDER</p><blockquote>“The important thing is not to stop <em>questioning.</em>”</blockquote><div class="closing-foot"><span>— ALBERT EINSTEIN</span><a href="writing.html">MORE THOUGHTS IN THE NOTEBOOK ↗</a></div></div>
-</section>
+<section class="manifesto container"><p class="eyebrow">A principle</p><blockquote>“I'm just a Schrödinger cat, who grabs a cup of coffee and feels happy and sad at the same time (t).”</blockquote></section>
 </main>
-<footer class="site-footer"><div class="container footer-wrap"><span>© 2026 DIBYADYOTI SARKAR</span><span>MADE OF QUESTIONS & COFFEE.</span><a href="writing.html">BLOGS ↗</a></div></footer>
-<script src="script.js"></script>
-</body></html>
+<footer class="site-footer"><div class="container footer-wrap"><span>© 2026 Dibyadyoti Sarkar</span><a href="writing.html">Blogs ↗</a></div></footer>
+<script src="script.js"></script></body></html>
